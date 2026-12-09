@@ -1,0 +1,6 @@
+M0 baseline: 66.89743404968749
+M1 peak gyro: -41.60136938896386 +3.20423 * preimpact_peak_gyro_deg_s
+M2 mean forward gyro: -27.705034622439086 +4.48512 * mean_forward_gyro_deg_s
+M3 quadratic peak: 1.3509073019080802 +0.376902 * preimpact_peak_gyro_deg_s +0.0440803 * peak_squared
+M4 peak + backswing: -35.83408613303851 +3.53312 * preimpact_peak_gyro_deg_s -1.915 * backswing_axis_excursion_deg
+M5 three features: -57.81121979983607 +2.13938 * preimpact_peak_gyro_deg_s +1.37675 * mean_forward_gyro_deg_s +2981.47 * accel_variation_rms_g
